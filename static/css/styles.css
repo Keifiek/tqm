@@ -1,0 +1,218 @@
+/*Estilos de la seccion base*/
+/* ======== ESTILOS GENERALES ======== */
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background-color: #f8f8f8;
+}
+
+/* ======== HEADER ======== */
+.tqm-header {
+    background: linear-gradient(90deg, #C49A8A, #ABC3B8);
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+/* ======== BARRA SUPERIOR ======== */
+.top-bar {
+    background-color: #7a857a;
+    color: #f1f1f1;
+    font-size: 0.85rem;
+    text-align: center;
+    padding: 4px 0;
+}
+
+/* ======== CONTENIDO PRINCIPAL ======== */
+.header-main {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0px 40px;
+}
+
+/* ======== LOGO ======== */
+.logo img{
+  width: 100%;
+  max-width: 100px; /* evita que crezca demasiado */
+  height: auto;     /* mantiene proporciones */
+}
+
+
+/* ======== BARRA DE BÚSQUEDA ======== */
+.search-box input {
+    width: 300px;
+    max-width: 100%;
+    padding: 8px 12px;
+    border: 1px solid #ccc;
+    border-radius: 20px;
+    outline: none;
+    font-size: 0.95rem;
+}
+
+/* ======== BOTONES ======== */
+.actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.btn-outline {
+    border: 1px solid #555;
+    background: white;
+    padding: 7px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: all 0.2s ease;
+}
+
+.btn-outline:hover {
+    background-color: #555;
+    color: white;
+}
+
+.btn-cart {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    border: 1px solid #555;
+    background: white;
+    padding: 7px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: all 0.2s ease;
+}
+
+.btn-cart:hover {
+    background-color: #555;
+    color: white;
+}
+
+.badge {
+    background-color: #333;
+    color: white;
+    border-radius: 50%;
+    padding: 2px 7px;
+    font-size: 0.8rem;
+}
+
+/*Finalizacion de seccion base*/
+
+/* ===== Hero Section ===== */
+.hero {
+  background: linear-gradient(to right, #d6a297, #c5d0bd);
+  padding: 4rem 2rem;
+}
+
+.hero-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1100px;
+  margin: 0 auto;
+  gap: 2rem;
+}
+
+.hero-text {
+  flex: 1;
+  text-align: center;
+}
+
+.hero-text h1 {
+  font-size: 2rem;
+  font-weight: 500;
+  margin-bottom: 1rem;
+}
+
+.hero-text p {
+  font-size: 1rem;
+  color: #444;
+  margin-bottom: 1.5rem;
+}
+
+.btn-comprar {
+  background-color: #8bb78b;
+  color: white;
+  font-weight: 500;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 6px;
+  cursor: pointer;
+  box-shadow: 0 3px 5px rgba(0, 0, 0, 0.2);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn-comprar:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 8px rgba(0, 0, 0, 0.25);
+}
+
+.hero-img img {
+  width: 250px;
+  border-radius: 10px;
+  box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* ===== Nuestras Flores ===== */
+.nuestras-flores {
+  text-align: center;
+  padding: 3rem 1rem;
+  background-color: #f9f9f9;
+}
+
+.nuestras-flores h2 {
+  font-size: 1.8rem;
+  font-weight: 600;
+  margin-bottom: 2rem;
+}
+
+.flores-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.flores-list {
+  display: flex;
+  gap: 2rem;
+  overflow: hidden;
+}
+
+.flor-card {
+  flex: 0 0 220px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  transition: transform 0.2s ease;
+}
+
+.flor-card:hover {
+  transform: translateY(-5px);
+}
+
+.flor-card img {
+  width: 100%;
+  border-radius: 10px 10px 0 0;
+}
+
+.flor-card p {
+  margin: 0.75rem 0;
+  font-weight: 500;
+  color: #333;
+}
+
+/* ===== Flechas ===== */
+.arrow {
+  background: none;
+  border: none;
+  font-size: 2rem;
+  cursor: pointer;
+  color: #444;
+  transition: color 0.2s;
+}
+
+.arrow:hover {
+  color: #222;
+}

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}My FastAPI Website{% endblock %}</title>
+    <link rel="stylesheet" href="{{ url_for('static', path='/css/styles.css') }}">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+    <header class="tqm-header">
+        <!-- Barra superior opcional -->
+        <div class="top-bar">
+            <small>🕓 Entrega el mismo día disponible</small>
+        </div>
+
+        <!-- Contenido principal -->
+        <div class="header-main">
+            <div class="logo">
+                <img src="{{ url_for('static', path='assets\logo_tqm.png') }}" alt="TQM Florería">
+            </div>
+
+            <div class="search-box">
+                <input type="text" placeholder="Buscar flores, arreglos...">
+            </div>
+
+            <div class="actions">
+                <button class="btn-outline">👤 Iniciar Sesión</button>
+                <button class="btn-cart">
+                    🛒 Carrito <span class="badge">3</span>
+                </button>
+            </div>
+        </div>
+    </header>
+    <div class="min-h-screen flex flex-col">
+
+        
+        <main class="flex-grow">
+            {% block content %}
+            {% endblock %}
+        </main>
+
+    <footer class="bg-gray-100 text-gray-700 text-center py-4 border-t">
+        © 2025 TQM Florería — Todos los derechos reservados
+    </footer>
+  </div>
+</body>
+</html>

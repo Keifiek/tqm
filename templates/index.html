@@ -1,0 +1,45 @@
+{% extends "base.html" %}
+
+{% block title %}Home Page{% endblock %}
+
+{% block content %}
+<!-- HERO SECTION -->
+<section class="hero">
+  <div class="hero-content">
+    <div class="hero-text">
+      <h1>Desde tqm hasta tu hogar sin necesidad de salir</h1>
+      <p>Ramos perfectos para cada situación.</p>
+      <button class="btn-comprar">COMPRAR AHORA</button>
+    </div>
+    <div class="hero-img">
+      <img src="{{ url_for('static', path='assets/ramohero1.png') }}" alt="Ramo de flores">
+    </div>
+  </div>
+</section>
+
+<!-- NUESTRAS FLORES -->
+<section class="nuestras-flores">
+  <h2>NUESTRAS FLORES</h2>
+  <div class="flores-container">
+    <button class="arrow left">❮</button>
+
+    <div class="flores-list">
+      <div class="flor-card">
+        <img src="{{ url_for('static', path='assets/tulipanes.png') }}" alt="Tulipanes">
+        <p>Tulipanes</p>
+      </div>
+      <div class="flor-card">
+        <img src="{{ url_for('static', path='assets/dedicatorias.png') }}" alt="Dedicatorias">
+        <p>Dedicatorias</p>
+      </div>
+      <div class="flor-card">
+        <img src="{{ url_for('static', path='assets/gerberas.png') }}" alt="Gerberas">
+        <p>Gerberas</p>
+      </div>
+    </div>
+
+    <button class="arrow right">❯</button>
+  </div>
+</section>
+
+{% endblock %}
